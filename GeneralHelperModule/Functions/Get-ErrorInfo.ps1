@@ -32,7 +32,6 @@ Function Get-ErrorInfo {
     PROCESS{
         $Info = [PSCustomObject]@{
             Exception = $ErrorRecord.Exception.Message
-            Testing   = $ErrorRecord.Exception.Message
             Reason    = $ErrorRecord.CategoryInfo.Reason
             Fullname  = $ErrorRecord.exception.GetType().fullname
             Target    = $ErrorRecord.CategoryInfo.TargetName
